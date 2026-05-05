@@ -39,13 +39,47 @@
 
   <!-- Hero Section (무제-1) -->
   <section id="home" class="hero">
-    <div class="hero-shape"></div>
     <div class="container hero-content">
       <div class="hero-text" style="text-align: center;">
         <h1 class="hero-title" style="text-align: left; display: inline-block;">괴정동<br>구의원<span style="font-size: 5pt; font-weight: 500; display: inline-block; vertical-align: baseline; margin-left: 5px;">후보</span><br><span>김진주</span></h1>
       </div>
-      <div class="hero-image">
+      <div class="hero-image" style="margin-bottom: 3rem;">
         <img src="assets/profile.png" alt="김진주 후보 프로필">
+      </div>
+      
+      <!-- Top Donation Box -->
+      <div class="donation-card" style="width: 100%; max-width: 500px; padding: 2.5rem 2rem; border-radius: 24px; box-shadow: var(--shadow-lg);">
+        <!-- 계좌번호 복사 -->
+        <div style="text-align: center; margin-bottom: 2.5rem;">
+          <p style="font-size: 1.1rem; color: var(--primary); font-weight: bold; margin-bottom: 0.5rem;">후원계좌</p>
+          <p style="font-size: clamp(1.4rem, 7vw, 1.8rem); font-weight: 900; color: var(--primary); margin-bottom: 1rem; white-space: nowrap; letter-spacing: -0.5px;">부산은행 101-2095-7782-09</p>
+          <button class="copy-btn-wide" onclick="copyText('101-2095-7782-09', this, 'account')">
+            계좌복사 <i class="fas fa-copy"></i>
+          </button>
+          <p style="font-size: 1rem; color: var(--text-gray); margin-top: 0.8rem;">예금주: 김진주후원회(사하구의원선거)</p>
+        </div>
+        
+        <!-- 전화번호 복사 -->
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <p style="font-size: 1.1rem; color: var(--primary); font-weight: bold; margin-bottom: 0.5rem;">후원문의</p>
+          <p style="font-size: 1.5rem; font-weight: 800; color: var(--primary); margin-bottom: 1rem;">010-4727-0149</p>
+          <button class="copy-btn-wide" onclick="copyText('01047270149', this, 'phone')">
+            번호복사 <i class="fas fa-copy"></i>
+          </button>
+        </div>
+        
+        <!-- 후원 안내 사항 -->
+        <details class="donation-details" style="text-align: left;">
+          <summary>후원 상세 안내 보기 <i class="fas fa-chevron-down"></i></summary>
+          <div class="donation-info-content">
+            <p style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle" style="color: var(--primary);"></i> 10만원까지는 전액 세액공제(연말정산 시 전액 돌려받음)</p>
+            <p style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle" style="color: var(--primary);"></i> 10만원 초과분은 연말정산 시 15% 세액공제 됩니다.</p>
+            <p style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle" style="color: var(--primary);"></i> 1인당 연간 최대 100만원까지 후원이 가능합니다.</p>
+            <p style="margin-bottom: 0.5rem; margin-top: 1rem; font-weight: bold; color: var(--text-dark);">영수증 발행을 위해 문자 보내주세요!</p>
+            <p style="color: var(--text-gray);">이름 / 주민번호 / 전화번호 / 주소 / 후원금액 / 입금일 기재</p>
+            <p style="font-size: 1.1rem; font-weight: 700; color: var(--primary); margin-top: 0.5rem;">010-4727-0149</p>
+          </div>
+        </details>
       </div>
     </div>
   </section>

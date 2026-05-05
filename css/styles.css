@@ -138,7 +138,7 @@ section:nth-child(even) {
 /* Hero Section */
 .hero {
   padding: 120px 0 60px;
-  background: #c5e4fa; /* Matches the solid light blue background in the first poster */
+  background: var(--sky); /* Matches the solid light blue background in the first poster */
   text-align: center;
   position: relative;
   overflow: hidden;
