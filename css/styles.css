@@ -136,12 +136,22 @@ section:nth-child(even) {
 }
 
 /* Hero Section */
-.hero {
-  padding: 120px 0 60px;
-  background: var(--sky); /* Matches the solid light blue background in the first poster */
+section.hero {
+  padding: 0;
+  background: transparent;
   text-align: center;
   position: relative;
   overflow: hidden;
+}
+
+.hero-blue-bg {
+  padding: 120px 0 60px;
+  background: #c5e4fa; /* 옅은 하늘색 */
+}
+
+.hero-white-bg {
+  padding: 40px 0 80px;
+  background: white;
 }
 
 .hero-content {
@@ -152,8 +162,20 @@ section:nth-child(even) {
   z-index: 2;
 }
 
+.hero-profile-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 0;
+}
+
 .hero-text {
-  margin-bottom: 2rem;
+  flex: 0 1 auto;
+  text-align: left;
   z-index: 3;
 }
 
@@ -176,14 +198,16 @@ section:nth-child(even) {
   letter-spacing: -2px;
   text-shadow: 2px 2px 0px white, -2px -2px 0px white, 2px -2px 0px white, -2px 2px 0px white; /* Strong white outline like poster */
   margin-bottom: 1rem;
+  display: inline-block;
+  text-align: left;
 }
 
 .hero-title span {
-  color: var(--secondary);
+  color: #38bdf8; /* 하늘색 */
 }
 
 .hero-image {
-  flex: 1;
+  flex: 0 1 auto;
   position: relative;
 }
 
@@ -199,6 +223,7 @@ section:nth-child(even) {
   box-shadow: var(--shadow-sm);
   position: relative;
   z-index: 2;
+  background-color: white;
 }
 
 .hero-shape {
@@ -622,7 +647,19 @@ footer p {
     text-align: center;
     padding-top: 2rem;
   }
-  .hero-title { font-size: 2.5rem; }
+  .hero-profile-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .hero-text {
+    text-align: center;
+    width: 100%;
+  }
+  .hero-title { 
+    font-size: 2.5rem; 
+    text-align: left;
+    display: inline-block;
+  }
   .hero-image { width: 100%; }
   section { padding: 4rem 0; }
   h2 { font-size: 2rem; }
